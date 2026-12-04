@@ -96,5 +96,7 @@ const d: Record<string, string> = {
   "Dewa app: profile settings": "Dewaアプリ： プロフィール設定",
   "Dewa app: privacy policy": "Dewaアプリ： プライバシーポリシー",
   "; ": "、",
+  "A small DevOps project I built to practice the full path from commit to a running service on free tiers. A Rust API with health and Prometheus metrics endpoints is tested in GitHub Actions, built into a distroless Docker image, scanned with Trivy and deployed to Render. A macOS runner builds and tests a small Swift package with Fastlane, Terraform describes the service, and a Prometheus and Grafana stack runs locally. TestFlight upload is documented but not run, since it needs the paid Apple Developer Program.":
+    "Rust・Docker・GitHub Actions・Terraform・Fastlaneで、コミットから稼働中のサービスまでの流れを無料枠だけで一通り練習するために作った小さなDevOpsプロジェクト。ヘルスチェックとPrometheusメトリクスを備えたRust APIをGitHub Actionsでテストし、distrolessのDockerイメージにビルドしてTrivyでスキャンし、Renderにデプロイしています。macOSランナーではFastlaneで小さなSwiftパッケージをビルド・テストし、サービスはTerraformで記述、PrometheusとGrafanaはローカルで動かします。TestFlightへのアップロードは有料のApple Developer Programが必要なため、手順の記載のみで実行はしていません。",
 };
 export default d;

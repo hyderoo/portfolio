@@ -359,6 +359,18 @@ export const projects: Project[] = [
     live: "https://downloadyuk.web.id",
     preview: "/previews/downloadyuk.webp",
   },
+  {
+    index: "27",
+    title: "Mobile DevOps Pipeline",
+    year: "2026",
+    description:
+      "A small DevOps project I built to practice the full path from commit to a running service on free tiers. A Rust API with health and Prometheus metrics endpoints is tested in GitHub Actions, built into a distroless Docker image, scanned with Trivy and deployed to Render. A macOS runner builds and tests a small Swift package with Fastlane, Terraform describes the service, and a Prometheus and Grafana stack runs locally. TestFlight upload is documented but not run, since it needs the paid Apple Developer Program.",
+    tags: ["Rust", "Docker", "GitHub Actions", "Terraform", "Fastlane"],
+    live: "https://ledger-api-l58j.onrender.com/health",
+    repo: "https://github.com/hyderoo/mobile-devops-pipeline",
+    preview: "/previews/devops-pipeline.webp",
+    ci: { repo: "hyderoo/mobile-devops-pipeline", workflow: "backend" },
+  },
 ];
 
 
