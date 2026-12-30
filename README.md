@@ -42,4 +42,22 @@ npm run dev
 
 ## Deploy
 
-Deployed on [Vercel](https://vercel.com). Push to `main` triggers a build.
+Hosted on [Cloudflare Pages](https://pages.cloudflare.com), project
+`hafiz-portfolio`, served at https://hafizhamdani.my.id/ (`www` redirects to
+the apex domain).
+
+- The app is a static export (`output: "export"` in `next.config.ts`), so
+  `npm run build` writes the whole site to `out/`.
+- Anything that needs a server lives in `functions/` as Pages Functions:
+  - `functions/api/run-suite.ts` dispatches the QuakeWatch workflow. The GitHub
+    token comes from the `GITHUB_RUN_TOKEN` environment variable and stays
+    server-side; the browser only calls this endpoint.
+  - `functions/_middleware.ts` sends `www` to the apex domain.
+- Security headers are declared in `public/_headers`, which is copied into the
+  build output.
+- Deploy with:
+
+  ```bash
+  npm run build
+  npx wrangler pages deploy out --project-name hafiz-portfolio --branch main
+  ```
